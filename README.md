@@ -176,6 +176,12 @@ fashion-mnist-classification-clustering
 │   ├── fashion-mnist_train.csv
 │   └── fashion-mnist_test.csv
 │
+├── images/
+│   ├── pca_projection.png
+│   ├── model_comparison.png
+│   ├── confusion_matrix.png
+│   └── kmeans_clustering.png
+│
 └── iads/
     ├── Classifiers.py
     ├── Clustering.py
@@ -242,6 +248,25 @@ This project demonstrates practical experience with:
 - Python Development
 
 ---
+
+# Results
+
+## PCA Visualization
+
+![PCA Projection](images/pca_projection.png)
+
+## Model Comparison
+
+![Model Comparison](images/model_comparison.png)
+
+## Confusion Matrix
+
+![Confusion Matrix](images/confusion_matrix.png)
+
+## Clustering Results
+
+![K-Means Clustering](images/kmeans_clustering.png)
+
 
 # Authors
 
