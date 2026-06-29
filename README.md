@@ -1,4 +1,4 @@
-# 👕 Fashion-MNIST Classification & Clustering
+# 👕 Fashion-MNIST Image Classification
 
 ## Project Overview
 
@@ -167,7 +167,7 @@ The performance of each approach was compared to identify the most effective met
 # Project Structure
 
 ```text
-fashion-mnist-classification-clustering
+Fashion-MNIST-Image-Classification
 │
 ├── README.md
 ├── projet-Yuksekkaya_Sadi.ipynb
